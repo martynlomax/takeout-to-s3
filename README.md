@@ -76,7 +76,7 @@ Streaming: Files are streamed through the Droplet's RAM. They are never saved to
 
 Ephemeral: The worker is designed to delete itself the moment the sync is complete.
 
-Cost: A standard sync usually costs less than $0.01 in DigitalOcean credits, as the worker only exists for the duration of the transfer.
+Cost: A standard sync usually costs less than $0.01 in DigitalOcean credits, as the worker only exists for the duration of the transfer. Data transfer fees may apply if the takeout backup is more than the transfer allowance included with the DigitalOcean Droplet.   
 
 ## ⚠️ Troubleshooting
 "Key identifiers are invalid"
